@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hola, soy Noemi Rosa Cristina Pacheco 👋
+Soy docente de Informatica, asignada al Bachillerato Técnico en Desarrollo de Software del Isntituto Nacional de Nueva Guadalupe, con los estudiantes de 1° y 3° año de bachillerato
+## Mis Conocientos
+* Base de datos
+* Redes
+* Programación
+* Páginas Web
+* Multimedia
+## Técnologías aprendidas en el bootcamp
+* Uso efectivo de la IA
+* Uso de n8n
+* Inicios de JS
+## Proyecto destacado
+* La creación de nodos en n8n para lectura y escritra de excel
+* Estructuras de selección
+* Envio de GMAIL
 
-<!--
-**Crys413/Crys413** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Email: noemi.rosa.pacheco@clases.edu.sv
